@@ -1,0 +1,267 @@
+{
+ "sceneId": "scene-01",
+ "canvas": {
+  "width": 1920,
+  "height": 1080
+ },
+ "storyBasis": "Ancient philosophy and Christianity, reason and faith, meet in one truth: Thomas Aquinas.",
+ "sceneDurationMs": 30152,
+ "elements": [
+  {
+   "id": "philosopher",
+   "label": "Greek philosopher",
+   "sequence": 1,
+   "narrativeRole": "ancient philosophy",
+   "subtitle": "What if you could bring together the greatest ideas of ancient philosophy and the teachings of Christianity into one unified understanding of the world?",
+   "type": "character",
+   "region": {
+    "x": 150,
+    "y": 350,
+    "width": 350,
+    "height": 665
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 300,
+    "durationMs": 3500,
+    "maskPaddingPx": 16,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     325,
+     350
+    ],
+    "end": [
+     325,
+     1015
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "church",
+   "label": "Church",
+   "sequence": 2,
+   "narrativeRole": "teachings of Christianity",
+   "subtitle": "What if you could bring together the greatest ideas of ancient philosophy and the teachings of Christianity into one unified understanding of the world?",
+   "type": "structure",
+   "region": {
+    "x": 1435,
+    "y": 200,
+    "width": 370,
+    "height": 805
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 3900,
+    "durationMs": 3500,
+    "maskPaddingPx": 16,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     1620,
+     200
+    ],
+    "end": [
+     1620,
+     1005
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "reason",
+   "label": "Reason arrow and light bulb",
+   "sequence": 3,
+   "narrativeRole": "reason",
+   "subtitle": "What if faith and reason, rather than contradicting one another, could actually lead us towards the same truth?",
+   "type": "symbol",
+   "region": {
+    "x": 490,
+    "y": 150,
+    "width": 365,
+    "height": 315
+   },
+   "reveal": {
+    "direction": "left_to_right",
+    "startMs": 8200,
+    "durationMs": 2200,
+    "maskPaddingPx": 16,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     490,
+     307
+    ],
+    "end": [
+     855,
+     307
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "faith",
+   "label": "Faith arrow and heart",
+   "sequence": 4,
+   "narrativeRole": "faith",
+   "subtitle": "What if faith and reason, rather than contradicting one another, could actually lead us towards the same truth?",
+   "type": "symbol",
+   "region": {
+    "x": 1065,
+    "y": 150,
+    "width": 365,
+    "height": 315
+   },
+   "reveal": {
+    "direction": "right_to_left",
+    "startMs": 10500,
+    "durationMs": 2100,
+    "maskPaddingPx": 16,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     1430,
+     307
+    ],
+    "end": [
+     1065,
+     307
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "truth",
+   "label": "Shining sun of truth",
+   "sequence": 5,
+   "narrativeRole": "the same truth",
+   "subtitle": "What if faith and reason, rather than contradicting one another, could actually lead us towards the same truth?",
+   "type": "symbol",
+   "region": {
+    "x": 855,
+    "y": 80,
+    "width": 210,
+    "height": 215
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 12700,
+    "durationMs": 1400,
+    "maskPaddingPx": 16,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     960,
+     80
+    ],
+    "end": [
+     960,
+     295
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "thomas",
+   "label": "Thomas Aquinas",
+   "sequence": 6,
+   "narrativeRole": "introduces Thomas Aquinas",
+   "subtitle": "This was the extraordinary ambition of one of the most influential Christian thinkers in history. His name was Thomas Aquinas.",
+   "type": "character",
+   "region": {
+    "x": 815,
+    "y": 425,
+    "width": 295,
+    "height": 605
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 14800,
+    "durationMs": 7000,
+    "maskPaddingPx": 16,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     962,
+     425
+    ],
+    "end": [
+     962,
+     1030
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "q-left",
+   "label": "Question mark (left)",
+   "sequence": 7,
+   "narrativeRole": "who was he?",
+   "subtitle": "But who was he, and why, more than seven hundred years after his death, is his thought still studied throughout the Catholic Church?",
+   "type": "symbol",
+   "region": {
+    "x": 640,
+    "y": 455,
+    "width": 125,
+    "height": 190
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 22700,
+    "durationMs": 2600,
+    "maskPaddingPx": 16,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     702,
+     455
+    ],
+    "end": [
+     702,
+     645
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "q-right",
+   "label": "Question mark (right)",
+   "sequence": 8,
+   "narrativeRole": "why is he still studied?",
+   "subtitle": "But who was he, and why, more than seven hundred years after his death, is his thought still studied throughout the Catholic Church?",
+   "type": "symbol",
+   "region": {
+    "x": 1180,
+    "y": 455,
+    "width": 125,
+    "height": 190
+   },
+   "reveal": {
+    "direction": "top_to_bottom",
+    "startMs": 25500,
+    "durationMs": 2800,
+    "maskPaddingPx": 16,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     1242,
+     455
+    ],
+    "end": [
+     1242,
+     645
+    ],
+    "easing": "easeInOut"
+   }
+  }
+ ]
+}

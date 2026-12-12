@@ -1,0 +1,111 @@
+{
+ "totalSec": 36.65,
+ "events": [
+  {
+   "type": "draw",
+   "at": 0.3,
+   "dur": 0.7,
+   "vol": 1.0
+  },
+  {
+   "type": "draw",
+   "at": 1.05,
+   "dur": 1.95,
+   "vol": 1.0
+  },
+  {
+   "type": "draw",
+   "at": 3.5,
+   "dur": 1.4,
+   "vol": 1.0
+  },
+  {
+   "type": "draw",
+   "at": 5.0,
+   "dur": 0.7,
+   "vol": 1.0
+  },
+  {
+   "type": "draw",
+   "at": 6.8,
+   "dur": 3.5,
+   "vol": 0.7
+  },
+  {
+   "type": "draw",
+   "at": 10.4,
+   "dur": 3.5,
+   "vol": 0.7
+  },
+  {
+   "type": "draw",
+   "at": 14.7,
+   "dur": 2.2,
+   "vol": 0.7
+  },
+  {
+   "type": "draw",
+   "at": 17.0,
+   "dur": 2.1,
+   "vol": 0.7
+  },
+  {
+   "type": "draw",
+   "at": 19.2,
+   "dur": 1.4,
+   "vol": 0.7
+  },
+  {
+   "type": "draw",
+   "at": 21.3,
+   "dur": 7.0,
+   "vol": 0.7
+  },
+  {
+   "type": "draw",
+   "at": 29.2,
+   "dur": 2.6,
+   "vol": 0.7
+  },
+  {
+   "type": "draw",
+   "at": 32.0,
+   "dur": 2.8,
+   "vol": 0.7
+  },
+  {
+   "type": "sparkle",
+   "at": 1.0
+  },
+  {
+   "type": "bell",
+   "at": 3.0
+  },
+  {
+   "type": "whoosh",
+   "at": 3.2
+  },
+  {
+   "type": "whoosh",
+   "at": 6.25,
+   "vol": 1.3
+  },
+  {
+   "type": "sparkle",
+   "at": 20.6
+  },
+  {
+   "type": "bell",
+   "at": 26.75,
+   "vol": 0.4
+  },
+  {
+   "type": "pop",
+   "at": 29.2
+  },
+  {
+   "type": "pop",
+   "at": 32.0
+  }
+ ]
+}

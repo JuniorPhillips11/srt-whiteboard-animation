@@ -1,0 +1,139 @@
+{
+ "sceneId": "scene-00",
+ "canvas": {
+  "width": 1920,
+  "height": 1080
+ },
+ "storyBasis": "Saints 101 intro",
+ "sceneDurationMs": 7000,
+ "elements": [
+  {
+   "id": "halo",
+   "label": "Halo",
+   "sequence": 1,
+   "narrativeRole": "intro title",
+   "subtitle": "",
+   "type": "text",
+   "region": {
+    "x": 765,
+    "y": 155,
+    "width": 390,
+    "height": 120
+   },
+   "reveal": {
+    "direction": "left_to_right",
+    "startMs": 300,
+    "durationMs": 700,
+    "maskPaddingPx": 12,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     765,
+     215
+    ],
+    "end": [
+     1155,
+     215
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "title",
+   "label": "Saints 101",
+   "sequence": 2,
+   "narrativeRole": "intro title",
+   "subtitle": "",
+   "type": "text",
+   "region": {
+    "x": 400,
+    "y": 295,
+    "width": 1120,
+    "height": 300
+   },
+   "reveal": {
+    "direction": "left_to_right",
+    "startMs": 1050,
+    "durationMs": 1950,
+    "maskPaddingPx": 12,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     400,
+     445
+    ],
+    "end": [
+     1520,
+     445
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "name",
+   "label": "Thomas Aquinas",
+   "sequence": 3,
+   "narrativeRole": "intro title",
+   "subtitle": "",
+   "type": "text",
+   "region": {
+    "x": 510,
+    "y": 650,
+    "width": 900,
+    "height": 165
+   },
+   "reveal": {
+    "direction": "left_to_right",
+    "startMs": 3500,
+    "durationMs": 1400,
+    "maskPaddingPx": 12,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     510,
+     732
+    ],
+    "end": [
+     1410,
+     732
+    ],
+    "easing": "easeInOut"
+   }
+  },
+  {
+   "id": "dates",
+   "label": "Dates",
+   "sequence": 4,
+   "narrativeRole": "intro title",
+   "subtitle": "",
+   "type": "text",
+   "region": {
+    "x": 740,
+    "y": 815,
+    "width": 440,
+    "height": 85
+   },
+   "reveal": {
+    "direction": "left_to_right",
+    "startMs": 5000,
+    "durationMs": 700,
+    "maskPaddingPx": 12,
+    "protectedRegions": []
+   },
+   "handPath": {
+    "start": [
+     740,
+     857
+    ],
+    "end": [
+     1180,
+     857
+    ],
+    "easing": "easeInOut"
+   }
+  }
+ ]
+}

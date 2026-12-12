@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#F5EBD7"/>
+  <g stroke="#1E1E1E" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+
+    <!-- 1. Greek philosopher (ancient philosophy) -->
+    <ellipse cx="250" cy="990" rx="45" ry="16" fill="#8B5A2B"/>
+    <ellipse cx="350" cy="990" rx="45" ry="16" fill="#8B5A2B"/>
+    <path d="M220 560 L380 560 L425 980 L175 980 Z" fill="#BFD7EA"/>
+    <path d="M232 572 L405 905" stroke="#3A6EA5" stroke-width="20" fill="none"/>
+    <circle cx="300" cy="440" r="72" fill="#F2C9A0"/>
+    <ellipse cx="230" cy="440" rx="16" ry="26" fill="#C9C9C9"/>
+    <ellipse cx="370" cy="440" rx="16" ry="26" fill="#C9C9C9"/>
+    <path d="M238 465 Q245 600 300 615 Q355 600 362 465 Q300 500 238 465 Z" fill="#FFFFFF"/>
+    <circle cx="278" cy="430" r="7" fill="#1E1E1E"/>
+    <circle cx="322" cy="430" r="7" fill="#1E1E1E"/>
+    <path d="M285 402 L270 397 M315 402 L330 397" fill="none"/>
+    <rect x="380" y="650" width="90" height="125" fill="#F4E2B0"/>
+    <ellipse cx="425" cy="650" rx="52" ry="14" fill="#E2C98A"/>
+    <ellipse cx="425" cy="775" rx="52" ry="14" fill="#E2C98A"/>
+    <path d="M400 690 L450 690 M400 715 L450 715 M400 740 L440 740" stroke-width="4" fill="none"/>
+    <circle cx="378" cy="712" r="22" fill="#F2C9A0"/>
+
+    <!-- 2. Church (Christian teaching) -->
+    <path d="M1620 222 L1620 300 M1594 250 L1646 250" stroke-width="22" fill="none"/>
+    <path d="M1620 222 L1620 300 M1594 250 L1646 250" stroke="#F2B731" stroke-width="11" fill="none"/>
+    <rect x="1580" y="378" width="80" height="180" fill="#E9C9A0"/>
+    <path d="M1568 380 L1620 300 L1672 380 Z" fill="#B5413A"/>
+    <rect x="1603" y="420" width="34" height="50" rx="17" fill="#6FA8DC"/>
+    <rect x="1480" y="648" width="280" height="345" fill="#E9C9A0"/>
+    <path d="M1458 652 L1620 525 L1782 652 Z" fill="#B5413A"/>
+    <circle cx="1620" cy="745" r="36" fill="#6FA8DC"/>
+    <path d="M1620 709 L1620 781 M1584 745 L1656 745" stroke-width="4" fill="none"/>
+    <path d="M1505 870 L1505 820 Q1530 790 1555 820 L1555 870 Z" fill="#6FA8DC"/>
+    <path d="M1685 870 L1685 820 Q1710 790 1735 820 L1735 870 Z" fill="#6FA8DC"/>
+    <path d="M1583 993 L1583 900 Q1620 850 1657 900 L1657 993 Z" fill="#7A4B2A"/>
+    <path d="M1440 995 L1800 995" stroke-width="8" fill="none"/>
+
+    <!-- 3. Reason: blue arrow + light bulb -->
+    <path d="M510 440 L815 268" stroke="#3A6EA5" stroke-width="22" fill="none"/>
+    <path d="M852 247 L825 294 L797 246 Z" fill="#3A6EA5"/>
+    <circle cx="620" cy="250" r="44" fill="#FFF27A"/>
+    <rect x="600" y="292" width="40" height="34" fill="#A0A0A0"/>
+    <path d="M603 305 L637 305 M603 316 L637 316" stroke-width="4" fill="none"/>
+    <path d="M556 200 L540 186 M620 182 L620 165 M684 200 L700 186" stroke-width="6" fill="none"/>
+
+    <!-- 4. Faith: red arrow + heart -->
+    <path d="M1410 440 L1105 268" stroke="#C0392B" stroke-width="22" fill="none"/>
+    <path d="M1068 247 L1095 294 L1123 246 Z" fill="#C0392B"/>
+    <path d="M1300 300 C1240 255 1240 205 1270 200 C1290 197 1300 212 1300 225 C1300 212 1310 197 1330 200 C1360 205 1360 255 1300 300 Z" fill="#E74C3C"/>
+
+    <!-- 5. Truth: shining sun -->
+    <g stroke="#E0A800" stroke-width="12">
+      <path d="M960 92 L960 112 M960 268 L960 288 M862 190 L882 190 M1038 190 L1058 190 M891 121 L905 135 M1015 245 L1029 259 M891 259 L905 245 M1015 135 L1029 121" fill="none"/>
+    </g>
+    <circle cx="960" cy="190" r="64" fill="#FFD23F"/>
+    <path d="M935 200 Q960 225 985 200" fill="none"/>
+    <circle cx="940" cy="178" r="6" fill="#1E1E1E"/>
+    <circle cx="980" cy="178" r="6" fill="#1E1E1E"/>
+
+    <!-- 6. Thomas Aquinas -->
+    <circle cx="960" cy="550" r="108" fill="none" stroke="#F2B731" stroke-width="14"/>
+    <path d="M860 645 L1060 645 L1102 1010 L818 1010 Z" fill="#262626"/>
+    <path d="M905 650 L1015 650 L1032 1010 L888 1010 Z" fill="#FFFFFF"/>
+    <circle cx="960" cy="560" r="80" fill="#F2C9A0"/>
+    <path d="M882 572 Q960 498 1038 572" stroke="#6B4226" stroke-width="26" fill="none"/>
+    <circle cx="925" cy="590" r="14" fill="#F4A3A3" stroke="none"/>
+    <circle cx="995" cy="590" r="14" fill="#F4A3A3" stroke="none"/>
+    <circle cx="935" cy="565" r="7" fill="#1E1E1E"/>
+    <circle cx="985" cy="565" r="7" fill="#1E1E1E"/>
+    <path d="M940 605 Q960 622 980 605" fill="none"/>
+    <rect x="915" y="775" width="90" height="115" fill="#8B2E2E"/>
+    <path d="M960 800 L960 865 M940 820 L980 820" stroke="#F2B731" stroke-width="8" fill="none"/>
+    <circle cx="912" cy="832" r="20" fill="#F2C9A0"/>
+    <circle cx="1008" cy="832" r="20" fill="#F2C9A0"/>
+    <ellipse cx="910" cy="1012" rx="40" ry="14" fill="#5A3A1E"/>
+    <ellipse cx="1010" cy="1012" rx="40" ry="14" fill="#5A3A1E"/>
+
+    <!-- 7 & 8. Question marks -->
+    <g fill="none" stroke="#E67E22" stroke-width="20">
+      <path d="M660 520 Q660 470 700 470 Q745 470 745 510 Q745 540 702 558 L702 590"/>
+      <path d="M1200 520 Q1200 470 1240 470 Q1285 470 1285 510 Q1285 540 1242 558 L1242 590"/>
+    </g>
+    <circle cx="702" cy="628" r="13" fill="#E67E22"/>
+    <circle cx="1242" cy="628" r="13" fill="#E67E22"/>
+  </g>
+</svg>
